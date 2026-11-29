@@ -1,4 +1,5 @@
-/*am copiat css-ul de la model pentru a începe de la 0 cu bootstrap, si am suprascris culorile si animațiile*/
+/*am copiat css-ul de la model pentru a începe de la 0 cu bootstrap, si am suprascris culorile si animațiile
+nu folosesc btn-succes pentru ca vreau butonul sa fie rosu asa ca am customizat btn.cta*/
 
 .site-header {
   background-color: #7c0442;

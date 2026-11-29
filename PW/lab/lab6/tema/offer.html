@@ -5,26 +5,40 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Vulturhalealeă – Ofertă</title>
+  <link href="../../../../bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="style.css"> <!-- own stylesheet -->
 </head>
 
 <body>
 
-  <header class="site-header" id="top">
-    <h1 class="hero-title">Vulturhaleală</h1>
-    <p>Mâncare vie și drăgălașă pentru vulturul tău flămând.</p>
+  <header class="site-header text-white py-4" id="top">
+    <div class="container">
+      <h1 class="hero-title h2 mb-1">Vulturhaleală</h1>
+      <p class="mb-0">Mâncare vie și drăgălașă pentru vulturul tău flămând.</p>
+    </div>
   </header>
 
-  <nav class="site-nav" aria-label="Main navigation">
-    <a href="index.html" class="nav-link">Acasă</a>
-    <a href="about.html" class="nav-link">Despre noi</a>
-    <a href="offer.html" class="nav-link current" aria-current="page">Ofertă</a>
-    <a href="gallery.html" class="nav-link">Galerie</a>
-    <a href="contact.html" class="nav-link">Contact</a>
+  <nav class="site-nav navbar navbar-expand-md bg-body-tertiary" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Vulturhaleală</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
+        aria-controls="mainMenu" aria-expanded="false" aria-label="Deschide meniul">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Acasă</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Despre noi</a></li>
+          <li class="nav-item"><a class="nav-link active current" aria-current="page" href="offer.html">Ofertă</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Galerie</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
   </nav>
 
-  <main>
-    <h2>Ofertă</h2>
+  <main class="container my-4">
+    <h2 class="mb-3">Ofertă</h2>
 
     <!-- TODO 5: a table (Lab 3) about your topic: a prices list, a schedule, a menu, a list of products...
          - <caption>, <thead> with scope="col", <tbody> with at least 4 rows, at least 4 columns
@@ -32,10 +46,10 @@
          - keep the wrapper and the classes: <div class="table-wrap"> <table class="data-table"> -->
 
 
-    <div class="table-wrap">
-      <table class="data-table">
+    <div class="table-responsive">
+      <table class="table table-bordered">
         <caption>Gama noastră de produse</caption>
-        <thead>
+        <thead class="table-dark">
           <tr>
             <th scope="col">Produs</th>
             <th scope="col">Categorie</th>
@@ -73,41 +87,43 @@
         </tbody>
       </table>
     </div>
-    <section id="iepuri" class="fade-in">
+    <section id="iepuri" class="py-3 fade-in">
       <h3>Iepuri de câmp.</h3>
       <p>O sursă consacrată de proteină pentru vulturul tău. Dacă nu îi dai iepure din când în când nu îl iubești.</p>
       <a href="#top">Înapoi sus</a>
     </section>
 
-    <section id="gaini" class="fade-in">
+    <section id="gaini" class="py-3 fade-in">
       <h3>Găini Bio</h3>
       <p>Pentru vulturii bătrâni se recomandă găini grase bio. Pisica nu este inclusă.</p>
       <a href="#top">Înapoi sus</a>
     </section>
 
-    <section id="cangur" class="fade-in">
+    <section id="cangur" class="py-3 fade-in">
       <h3>Pui de cangur</h3>
       <p>Vulturul tău nu a trăit până când nu a sfâșiat un pui de cangur. Știai că în Australia sunt mai mulți canguri
         decât oameni? Nu pentru mult timp, dacă alegeți puii noștii de cangur suculenți.</p>
       <a href="#top">Înapoi sus</a>
     </section>
-    <section id="viezure" class="fade-in">
+    <section id="viezure" class="py-3 fade-in">
       <h3>Viezure</h3>
       <p>Pentru acvila ta agresivă.</p>
       <a href="#top">Înapoi sus</a>
     </section>
 
-    <footer class="site-footer">
-      <p>
-        <a href="index.html">vulturhaleală.food</a>
-        · <a href="mailto:mailto:alexandru.tofanel@student.unitbv.ro">alexandru.tofanel@student.unitbv.ro</a>
-        · <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">Hartă (se deschide într-o
-          filă nouă)</a>
-        · <a href="#top">Înapoi sus</a>
+  </main>
+  <footer class="site-footer py-3">
+    <div class="container">
+      <p class="mb-1">
+        <a class="link-light" href="index.html">vulturhaleală.food</a>
+        · <a class="link-light" href="mailto:alexandru.tofanel@student.unitbv.ro">alexandru.tofanel@student.unitbv.ro</a>
+        · <a class="link-light" href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">Hartă (se deschide într-o filă nouă)</a>
+        · <a class="link-light" href="#top">Înapoi sus</a>
       </p>
-      <p class="small">Laboratorul 5 · site realizat de Tofănel Alexandru.</p>
-    </footer>
-
+      <p class="small mb-0">Laboratorul 6 · site realizat de Tofănel Alexandru.</p>
+    </div>
+  </footer>
+  <script src="../../../../bootstrap/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 
 </html>
