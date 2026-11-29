@@ -14,9 +14,10 @@
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-.navbar .nav-link:hover {
-  background-color: #cfd8dc;
-  color: #ff0000;
+.navbar .nav-link:hover,
+.navbar .nav-link:focus-visible {
+  background-color: #ff0000;
+  color: #fff;
 }
 
 .navbar .nav-link.current {
@@ -96,7 +97,7 @@
   }
 
   50% {
-    transform: scale(1.5);
+    transform: scale(1.1);
   }
 
   100% {
