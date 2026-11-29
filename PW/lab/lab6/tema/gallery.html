@@ -30,7 +30,8 @@
           <li class="nav-item"><a class="nav-link" href="index.html">Acasă</a></li>
           <li class="nav-item"><a class="nav-link" href="about.html">Despre noi</a></li>
           <li class="nav-item"><a class="nav-link" href="offer.html">Ofertă</a></li>
-          <li class="nav-item"><a class="nav-link active current" aria-current="page" href="gallery.html">Galerie</a></li>
+          <li class="nav-item"><a class="nav-link active current" aria-current="page" href="gallery.html">Galerie</a>
+          </li>
           <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
         </ul>
       </div>
@@ -38,20 +39,125 @@
   </nav>
 
   <main class="container my-4">
-    <h2>Galerie cu vulturi.</h2>
+    <h2>Caruselul cu vulturi.</h2>
     <p class="mb-3">Ce vulturi fumoși, te-ar durea sufletul să îi lași flămânzi. La fel și vulturul tău.</p>
 
-      <!-- TODO 6: at least 6 images in a grid of cards (3 per row from medium screens up).
-         Copy the block below 6 times, change image and alt. Each alt describes the image (never "image1").
-         The files image1.png ... image6.png are in images/ (you can use your own images; write their source in README.md). -->
+    <div id="vulturiCarousel" class="carousel slide mb-4" data-bs-ride="carousel" aria-label="Galerie foto cu vulturi">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#vulturiCarousel" data-bs-slide-to="0" class="active" aria-current="true"
+          aria-label="Imaginea 1"></button>
+        <button type="button" data-bs-target="#vulturiCarousel" data-bs-slide-to="1" aria-label="Imaginea 2"></button>
+        <button type="button" data-bs-target="#vulturiCarousel" data-bs-slide-to="2" aria-label="Imaginea 3"></button>
+        <button type="button" data-bs-target="#vulturiCarousel" data-bs-slide-to="3" aria-label="Imaginea 4"></button>
+        <button type="button" data-bs-target="#vulturiCarousel" data-bs-slide-to="4" aria-label="Imaginea 5"></button>
+        <button type="button" data-bs-target="#vulturiCarousel" data-bs-slide-to="5" aria-label="Imaginea 6"></button>
+        <button type="button" data-bs-target="#vulturiCarousel" data-bs-slide-to="6" aria-label="Imaginea 7"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="images/baldeagle.jpg" class="d-block w-100" alt="Vultur american">
+          <div class="carousel-caption d-none d-md-block">
+            <h3 class="h5">Vultur american</h3>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/vulturaur.jpg" class="d-block w-100" alt="Vultur auriu">
+          <div class="carousel-caption d-none d-md-block">
+            <h3 class="h5">Vultur auriu</h3>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/vulturharpy.jpg" class="d-block w-100" alt="Vultur harpy">
+          <div class="carousel-caption d-none d-md-block">
+            <h3 class="h5">Vultur harpy</h3>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/vulturpeste.jpg" class="d-block w-100" alt="Vultur pe$te">
+          <div class="carousel-caption d-none d-md-block">
+            <h3 class="h5">Vultur pescar african</h3>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/japonez.jpg" class="d-block w-100" alt="Vultur japonez">
+          <div class="carousel-caption d-none d-md-block">
+            <h3 class="h5">Vultur japonez</h3>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/filip.jpg" class="d-block w-100" alt="Vultur filipinez">
+          <div class="carousel-caption d-none d-md-block">
+            <h3 class="h5">Vultur filipinez</h3>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/imperial.jpg" class="d-block w-100" alt="Acvilă imperială">
+          <div class="carousel-caption d-none d-md-block">
+            <h3 class="h5">Acvilă imperială</h3>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#vulturiCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Imaginea anterioară</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#vulturiCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Imaginea următoare</span>
+      </button>
+    </div>
+    <h2>Galerie cu vulturi.</h2>
+
     <div class="row row-cols-2 row-cols-md-3 g-3">
-      <div class="col"><div class="card h-100 lift"><img src="images/baldeagle.jpg" class="card-img-top" alt="Vultur American"></div></div>
-      <div class="col"><div class="card h-100 lift"><img src="images/vulturaur.jpg" class="card-img-top" alt="Vultur Auriu"></div></div>
-      <div class="col"><div class="card h-100 lift"><img src="images/vulturharpy.jpg" class="card-img-top" alt="Vultur Harpy"></div></div>
-      <div class="col"><div class="card h-100 lift"><img src="images/vulturpeste.jpg" class="card-img-top" alt="Vultur pescar african"></div></div>
-      <div class="col"><div class="card h-100 lift"><img src="images/japonez.jpg" class="card-img-top" alt="Vultur japonez"></div></div>
-      <div class="col"><div class="card h-100 lift"><img src="images/filip.jpg" class="card-img-top" alt="Vultur filipinez"></div></div>
-      <div class="col"><div class="card h-100 lift"><img src="images/imperial.jpg" class="card-img-top" alt="Acvilă imperială"></div></div>
+      <div class="col">
+        <div class="card h-100 lift">
+          <a href="images/baldeagle.jpg">
+            <img src="images/baldeagle.jpg" class="card-img-top" alt="Vultur american">
+          </a>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 lift">
+          <a href="images/vulturaur.jpg">
+            <img src="images/vulturaur.jpg" class="card-img-top" alt="Vultur auriu">
+          </a>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 lift">
+          <a href="images/vulturharpy.jpg">
+            <img src="images/vulturharpy.jpg" class="card-img-top" alt="Vultur harpy">
+          </a>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 lift">
+          <a href="images/vulturpeste.jpg">
+            <img src="images/vulturpeste.jpg" class="card-img-top" alt="Vultur pe$te">
+          </a>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 lift">
+          <a href="images/japonez.jpg">
+            <img src="images/japonez.jpg" class="card-img-top" alt="Vultur japonez">
+          </a>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 lift">
+          <a href="images/filip.jpg">
+            <img src="images/filip.jpg" class="card-img-top" alt="Vultur filipinez">
+          </a>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100 lift">
+          <a href="images/imperial.jpg">
+            <img src="images/imperial.jpg" class="card-img-top" alt="Acvilă imperială">
+          </a>
+        </div>
+      </div>
     </div>
   </main>
 
@@ -59,8 +165,10 @@
     <div class="container">
       <p class="mb-1">
         <a class="link-light" href="index.html">vulturhaleală.food</a>
-        · <a class="link-light" href="mailto:alexandru.tofanel@student.unitbv.ro">alexandru.tofanel@student.unitbv.ro</a>
-        · <a class="link-light" href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">Hartă (se deschide într-o filă nouă)</a>
+        · <a class="link-light"
+          href="mailto:alexandru.tofanel@student.unitbv.ro">alexandru.tofanel@student.unitbv.ro</a>
+        · <a class="link-light" href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">Hartă
+          (se deschide într-o filă nouă)</a>
         · <a class="link-light" href="#top">Înapoi sus</a>
       </p>
       <p class="small mb-0">Laboratorul 6 · site realizat de Tofănel Alexandru.</p>
@@ -68,4 +176,5 @@
   </footer>
   <script src="../../../../bootstrap/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>
