@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vulturhalealeă</title>
+  <link href="../../../bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!---pe site am clonat repo-ul de bootsrap, i-am șters folderele specifice pt git
+  ca să îl servrască de pe serverul meu, la locația de mai sus. Înainte să trimit tema
+  am comentat linia aia să îl ia de pe cdn-->
+  <!--<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+-->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="bg-success text-white py-4" id="top">
+    <div class="container">
+      <h1 class="h2 mb-1">Vulturhaleală</h1>
+      <p class="mb-0">Mâncare vie și drăgălașă pentru vulturul tău flămând.</p>
+    </div>
+  </header>
+
+  <nav class="navbar navbar-expand-md bg-body-tertiary" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Vulturhaleală</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
+        aria-controls="mainMenu" aria-expanded="false" aria-label="Deschide meniul">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html" class="nav-link current"
+              aria-current="page">Acasă</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html" class="nav-link">Despre noi</a></li>
+          <li class="nav-item"><a class="nav-link" href="offer.html" class="nav-link">Ofertă</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html" class="nav-link">Galerie</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- TODO 1: in ALL 5 pages replace "Numele site-ului", "Sloganul site-ului", the e-mail and the footer text
+         (header, <title>, footer) with your own topic. Choose a topic of your own: a club, a shop, a hobby, a band, a trip... -->
+
+  <!-- TODO 2: welcome section: an h2, a short paragraph (2 sentences) and a button-link to contact.html:
+         <a href="contact.html" class="cta pulse">...</a>
+         Add class="fade-in" on the <section> (fade-in is defined in style.css). -->
+  <main class="container my-4">
+    <section class="py-3">
+      <h2>Țipă vuturul tău la tine de foame? Ai impresia că se uită cu prea multă poftă către gâtul tău? AM EU
+        SOLUȚIA!</h2>
+      <p class="lead">Cresc animale mici: iepuri, șoareci de câmp, găini, șerpi, pentru vulturul tău flămând. Se
+        livrează vii la orice
+        oră, hrănitoare, fără hormoni de creștere, acestea asigură nutriția optimă pentru vulturul tău.</p>
+      <a href="contact.html" class="btn btn-success btn-lg">CONTACTEAZĂ-MĂ</a>
+    </section>
+
+    <!-- TODO 3: three cards. Copy the card below 3 times and change image, alt, title, text and the link.
+         class="col" = a column of the .cards row (TODO 11 in style.css): 3 cards in a row on a wide screen, one under the other on a phone.
+         Each link goes to a SECTION of another page (e.g. about.html#history): the id must exist there (TODO 4). -->
+    <section>
+      <h2>Cu ce poți să îți îndopi vulturul?</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 lift">
+            <img src="images/iepuri.jpg" class="card-img-top" alt="Iepuri delicioși.">
+            <div class="card-body">
+              <h3 class="h5 card-title">Iepuri de câmp.</h3>
+              <p class="card-text">O sursă consacrată de proteină pentru vulturul tău. Dacă nu îi dai iepure din când
+                în când nu îl
+                iubești.</p>
+              <a class="btn btn-outline-success" href="offer.html#iepuri">Detalii</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 lift">
+            <img class="card-img-top" src="images/gaini.jpg" alt="Găini bio (pisica nu este inclusă)">
+            <div class="card-body">
+              <h3 class="h5 card-title">Găini Bio</h3>
+              <p class="card-text"> Pentru vulturii bătrâni se recomandă găini grase bio. Pisica nu este inclusă.</p>
+              <a class="btn btn-outline-success" href="offer.html#gaini">Detalii</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 lift">
+            <img class="card-img-top" src="images/kang.jpg" alt="Pui de cangur." class="fit">
+            <div class="card-body">
+              <h3 class="h5 card-title">Pui de cangur</h3>
+              <p class="card-text"> Vulturul tău nu a trăit până când nu a sfâșiat un pui de cangur. Știai că în
+                Australia sunt mai
+                mulți
+                canguri decât oameni? Nu pentru mult timp, dacă alegeți puii noștii de cangur suculenți.</p>
+              <a class="btn, btn-outline-success" href="offer.html#cangur">Detalii</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 lift">
+            <img class="card-img-top" src="images/viezure.jpg" alt="Viezure.">
+            <div class="card-body">
+              <h3 class="card-tile h5">Viezure</h3>
+              <p class="card-text"> Pentru acvila ta agresivă.</p>
+              <a class="btn btn-outline-success" href="offer.html#viezure">Detalii</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-white py-3">
+    <div class="container">
+    <p class="mb-1">
+      <a class="link-light" href="index.html">vulturhaleală.food</a>
+      · <a class="link-light" href="mailto:mailto:alexandru.tofanel@student.unitbv.ro">alexandru.tofanel@student.unitbv.ro</a>
+      · <a class="link-light" href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">Hartă (se deschide într-o
+        filă nouă)</a>
+      · <a href="#top">Înapoi sus</a>
+    </p>
+    <p class="small mb-0">Laboratorul 5 · site realizat de Tofănel Alexandru.</p>
+  </div>
+  </footer>
+  <script src="../../../bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <!--<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script> -->
+</body>
+
+</html>
