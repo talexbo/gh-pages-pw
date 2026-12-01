@@ -10,7 +10,8 @@
 </head>
 
 <body>
-
+  <video class="page-background" autoplay muted loop playsinline aria-hidden="true">
+  <source src="https://alexbogdan.tech/videos/background.mp4" type="video/mp4"></video>
   <header class="site-header text-white py-4" id="top">
     <div class="container">
       <h1 class="hero-title h2 mb-1">Vulturhaleală</h1>
@@ -104,18 +105,65 @@
       <a href="#top">Înapoi sus</a>
     </section>
 
+    <section class="my-4">
+      <h3>Sfaturi nutriționale pentru vulturi.</h3>
+
+      <details>
+        <summary>Ce animăluț drăgălaș să cumpăr?</summary>
+        <p class="mt-2">
+          Consultă oferta și cere sfatul unui veterinar specializat în vulturi
+          pentru a optimiza nutriția păsării tale, dar poți lua de toate să vezi ce îi place. 
+        </p>
+      </details>
+    </section>
+
+    <section class="my-4">
+      <h3>Video cu vulturi.</h3>
+      <video class="w-100" controls preload="metadata">
+        <source src="https://alexbogdan.tech/videos/vultur.mp4" type="video/mp4">
+        Browserul tău nu e destul de puternic pentru acești vulturi!
+      </video>
+    </section>
+
+    <button type="button" class="btn cta" data-bs-toggle="modal" data-bs-target="#orderInfoModal">
+      Cum funcționează comanda?
+    </button>
+
+    <div class="modal fade" id="orderInfoModal" tabindex="-1" aria-labelledby="orderInfoModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h5" id="orderInfoModalLabel">Informații despre comandă</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Închide"></button>
+          </div>
+          <div class="modal-body">
+            <p>Alege prada râvnită din ofertă și trimite-ne o solicitare folosind formularul de vânat, pardon, contact.</p>
+            <p>Noi când primim comanda ta de la tine, localizăm animăluțul și îl extragem din mediul său, pentru a fi consumat de 
+              vulturul tău flămând. Îl vei primi pe preș în 24 de ore viu și legat. 
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Închide</button>
+            <a href="contact.html#prada" class="btn cta">Vezi formularul</a>
+          </div>
+        </div>
+      </div>
+    </div>
   </main>
   <footer class="site-footer py-3">
     <div class="container">
       <p class="mb-1">
         <a class="link-light" href="index.html">vulturhaleală.food</a>
-        · <a class="link-light" href="mailto:alexandru.tofanel@student.unitbv.ro">alexandru.tofanel@student.unitbv.ro</a>
-        · <a class="link-light" href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">Hartă (se deschide într-o filă nouă)</a>
+        · <a class="link-light"
+          href="mailto:alexandru.tofanel@student.unitbv.ro">alexandru.tofanel@student.unitbv.ro</a>
+        · <a class="link-light" href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">Hartă
+          (se deschide într-o filă nouă)</a>
         · <a class="link-light" href="#top">Înapoi sus</a>
       </p>
       <p class="small mb-0">Laboratorul 6 · site realizat de Tofănel Alexandru.</p>
     </div>
   </footer>
+
   <script src="https://alexbogdan.tech/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 
