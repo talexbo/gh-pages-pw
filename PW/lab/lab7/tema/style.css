@@ -193,3 +193,8 @@ video.eagle-video {
 #orderInfoModal.modal {
   color:black;
 }
+
+.banner-lat {
+  width: 101%;
+  max-width: none;
+}
