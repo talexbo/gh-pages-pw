@@ -6,21 +6,25 @@
 
 ## Sursa imaginilor proprii (dacă ai schimbat imaginile din `images/`)
 Scrie de unde sunt imaginile și licența lor.
+    Cea cu licență proprietară o pot folosi în scopul ăsta, pentru că e fair use. Pe de altă parte având în vedere că sursa este facebook și ICCJ a creat deja precedentul legal că facebook.com e considerat spațiu public (https://www.clujust.ro/decizia-iccj-nr-4546-reteaua-de-socializare-facebook-este-spatiu-public/), cred că se poate argumenta în instanță că a reproduce orice material de pe social media nu poate fi o încalcare de copyright-ului deoarece la fel cum ai dreptul să filmezi orice din spațiul public, ar trebuii să poți înregistra orice și de pe social media.
 
-Pe pagina index.html am 4 imagini, le-am găsit pe ddg și am văzut că trebuie să le menționăm sursa doar când am rezolvat pagina galerie.
+gaini.jpg (generată cu AI. Nu cred că imaginile generate cu AI pot avea licență)
+vizeure.jpg (https://www.facebook.com/61551742253839/posts/-bursuc-%F0%9D%91%80%F0%9D%91%92%F0%9D%91%99%F0%9D%91%92%F0%9D%91%A0-%F0%9D%91%9A%F0%9D%91%92%F0%9D%91%99%F0%9D%91%92%F0%9D%91%A0foto-marius-petric-wildromania-bursuc-europeanbadger/122243056460058075/) (© All rights reserved Marius Petric)
+iepuri.jpg (https://images.pexels.com/photos/21198651/pexels-photo-21198651.jpeg) (https://www.pexels.com/ro-RO/license/)
+maromota.jpg https://pxhere.com/en/photo/1524271 (CC0 - Public Domain)
+soarec.jpg https://pxhere.com/en/photo/972690 (CC0 - Public Domain)
 
-index.html https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Flookaside.fbsbx.com%2Flookaside%2Fcrawler%2Fmedia%2F%3Fmedia_id%3D122207539130058075&f=1&nofb=1&ipt=35e6773f0a88be4e3a25cc6fa934f475723699abc6533237e2ae1efe2ba874bf&ipo=images (linkul inițial e 404, nu știu ce licență are, e o imagine cu un viezure)
-
-gallery.html (de pe wikipedia, au licențe diverse; menționate pe wikipedia; oricum fair-use acoperă scopurile educaționale, deci nu contează licențele pe pagina asta; majoritatea sunt totuși sub licențe creative commons.)
-
-https://en.wikipedia.org/wiki/File:Bald.eagle.closeup.arp-sh.750pix.jpg
-https://commons.wikimedia.org/wiki/File:Golden_Eagle_flying.jpg
-https://commons.wikimedia.org/wiki/File:African_fish_eagle_(Haliaeetus_vocifer).jpg
-https://commons.wikimedia.org/wiki/File:Portrait-of-a-Harpy-Eagle.jpg
-https://commons.wikimedia.org/wiki/File:Philippine_Eagle_an_Endangered_Species.jpg
-https://commons.wikimedia.org/wiki/File:White-tailed_eagle,_Japan%3B_January_2021_(04).jpg
-https://commons.wikimedia.org/wiki/File:Imperial_Eagle_(Aquila_heliaca)_(34637213475).jpg
+https://en.wikipedia.org/wiki/File:Bald.eagle.closeup.arp-sh.750pix.jpg (domeniu public)
+https://commons.wikimedia.org/wiki/File:Golden_Eagle_flying.jpg (https://creativecommons.org/licenses/by/2.0/deed.en)
+https://commons.wikimedia.org/wiki/File:African_fish_eagle_(Haliaeetus_vocifer).jpg (https://creativecommons.org/licenses/by-sa/4.0/deed.en)
+https://commons.wikimedia.org/wiki/File:Portrait-of-a-Harpy-Eagle.jpg (https://creativecommons.org/licenses/by-sa/3.0/deed.en)
+https://commons.wikimedia.org/wiki/File:Philippine_Eagle_an_Endangered_Species.jpg (https://creativecommons.org/licenses/by-sa/2.0/deed.en)
+https://commons.wikimedia.org/wiki/File:White-tailed_eagle,_Japan%3B_January_2021_(04).jpg (https://creativecommons.org/licenses/by/2.0/deed.en)
+https://commons.wikimedia.org/wiki/File:Imperial_Eagle_(Aquila_heliaca)_(34637213475).jpg (https://creativecommons.org/licenses/by-sa/2.0/deed.en)
 
 ## Observații (opțional)
 Ce a fost greu? Ce nu ai reușit să faci?
+
+Am cerut AI-ului să îmi explice cum schimb culuarea butoanelor daca sunt butoane bootstrap si după să îmi explice ce este sintaxa cu --bs- 
+"The declarations starting with --bs- are CSS custom properties (variables). Here, they set Bootstrap button styles"
 
