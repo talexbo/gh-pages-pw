@@ -1,6 +1,6 @@
-# Laborator 6 – Mini-site BOOTSTRAP
+# Laborator 7 – Mini-site BOOTSTRAP
 
-**Nume și prenume: Tofănel Alexandru**
+**Nume și prenume: Tofănel Alexandru Bogdan**
 **Grupa: 10LF152**
 **Subiectul site-ului:Magazin de hrană vie pentru vulturi**
 
@@ -22,9 +22,13 @@ https://commons.wikimedia.org/wiki/File:Philippine_Eagle_an_Endangered_Species.j
 https://commons.wikimedia.org/wiki/File:White-tailed_eagle,_Japan%3B_January_2021_(04).jpg (https://creativecommons.org/licenses/by/2.0/deed.en)
 https://commons.wikimedia.org/wiki/File:Imperial_Eagle_(Aquila_heliaca)_(34637213475).jpg (https://creativecommons.org/licenses/by-sa/2.0/deed.en)
 
+Imaginea din gif e public domain (sursa: duckduckgo cu filtru de public domain). Video-ul din background este public domain (youtube cu filtru de public domain).
+
+
 ## Observații (opțional)
 Ce a fost greu? Ce nu ai reușit să faci?
 
-Am cerut AI-ului să îmi explice cum schimb culuarea butoanelor daca sunt butoane bootstrap si după să îmi explice ce este sintaxa cu --bs- 
-"The declarations starting with --bs- are CSS custom properties (variables). Here, they set Bootstrap button styles"
+Grafica din GIMP. Sa fac bannerul sa incapa în pagină astfel incat să pară că vulturele zboară prin marginea ecranului. A trebuit să nu folosesc bootstrap pentru partea aia.
+Am facut tot textul din body alb pentru ca am intunecat fundalull dar asta a stricat modalul, acolo am intrebat ai-ul pe divurile alea sa imi zica ce combinație de id și clasă ar trebui să primească color:black.
+A mers. De asemenea dacă serverul este online (pentru că e prea mare să intre în zip) ar trebui să servească backgroundul un video. Am întrebat AI-ul cum fac asta. (Dar asta nu era un obiectiv al laboratorului). 
 

@@ -198,7 +198,7 @@ video.eagle-video {
   width: 100%;
   overflow: hidden;
 }
-
+/* vreau să zboare păsărica după ecran și de aia nu am folosit w-100*/
 .banner-wide {
   width: 101%;
   max-width: none;
