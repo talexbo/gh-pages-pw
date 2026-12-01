@@ -189,3 +189,7 @@ video.eagle-video {
   max-height: 800px;
   object-fit: contain;
 }
+
+#orderInfoModal.modal {
+  color:black;
+}
