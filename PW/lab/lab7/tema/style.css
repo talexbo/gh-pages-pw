@@ -183,3 +183,7 @@ body {
 #message:hover::placeholder {
   opacity: 0;
 }
+
+.w-100 {
+  max-height:800px;
+}
