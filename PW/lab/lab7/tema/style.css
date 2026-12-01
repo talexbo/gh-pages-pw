@@ -194,7 +194,12 @@ video.eagle-video {
   color:black;
 }
 
-.banner-lat {
-  width: 150%;
+.banner-frame {
+  width: 100%;
+  overflow: hidden;
+}
+
+.banner-wide {
+  width: 101%;
   max-width: none;
 }
