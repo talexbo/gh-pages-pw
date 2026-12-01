@@ -1,5 +1,7 @@
 body {
   color: #fff;
+  background: #441145;
+  isolation: isolate;
 }
 
 .site-header {
@@ -28,13 +30,17 @@ body {
 .navbar .nav-link {
   color: #1b1b1b;
   transition: background-color 0.3s ease, color 0.3s ease;
+  border-radius: 12px;
 }
-
+.navbar-nav {
+  gap: 0.5rem;
+}
 .navbar .nav-link:hover,
 .navbar .nav-link:focus-visible,
 .navbar .nav-link.current {
   background-color: #ff0000;
   color: #fff;
+
 }
 
 .btn.cta {
@@ -135,10 +141,6 @@ body {
   animation: fade-in 1.2s ease-in;
 }
 
-body {
-  background: transparent;
-  isolation: isolate;
-}
 
 .page-background {
   position: fixed;
