@@ -1,4 +1,4 @@
-/* style.css – Laborator 8
+/* style.css – Laborator 9
    Loaded AFTER Bootstrap. Layout, menu, cards, table and buttons now come from Bootstrap;
    only the colours, the animations and a few own rules stay here. */
 
@@ -135,4 +135,38 @@ thead th {
   border-left: 4px solid #1b5e20;
   padding: 0.75rem 1rem;
   min-height: 3rem;
+}
+
+/* ---------- Lab 9: dark mode ----------
+   JavaScript adds/removes the class "dark-mode" on <body> (classList.toggle).
+   Bootstrap 5.3 reads its colours from CSS variables, so we only change the variables. */
+body.dark-mode {
+  --bs-body-bg: #121212;
+  --bs-body-bg-rgb: 18, 18, 18;
+  --bs-body-color: #eeeeee;
+  --bs-body-color-rgb: 238, 238, 238;
+  --bs-tertiary-bg: #1e1e1e;
+  --bs-tertiary-bg-rgb: 30, 30, 30;
+  --bs-border-color: #444444;
+  --bs-secondary-color: #bbbbbb;
+  --bs-link-color-rgb: 129, 199, 132;
+  --bs-link-hover-color-rgb: 165, 214, 167;
+}
+
+body.dark-mode .navbar .nav-link,
+body.dark-mode .navbar .navbar-brand {
+  color: #eeeeee;
+}
+
+body.dark-mode .output {
+  background-color: #1e2a1e;
+}
+
+body.dark-mode .btn-outline-secondary {
+  color: #eeeeee;
+  border-color: #888888;
+}
+
+body.dark-mode .form-text {
+  color: #ff8a80 !important;   /* lighter red, readable on a dark background */
 }

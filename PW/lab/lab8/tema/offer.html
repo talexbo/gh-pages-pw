@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vulturhalealeă – Ofertă</title>
+  <link href="https://alexbogdan.tech/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <video class="page-background" autoplay muted loop playsinline aria-hidden="true">
+  <source src="https://alexbogdan.tech/videos/background.mp4" type="video/mp4"></video>
+  <header class="site-header text-white py-4" id="top">
+    <div class="container">
+      <h1 class="hero-title h2 mb-1">Vulturhaleală</h1>
+      <p class="mb-0">Mâncare vie și drăgălașă pentru vulturul tău flămând.</p>
+    </div>
+  </header>
+
+  <nav class="site-nav navbar navbar-expand-md bg-body-tertiary" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><img src="images/vulturhaleala.png" alt="Vulturhaleală" height="50"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
+        aria-controls="mainMenu" aria-expanded="false" aria-label="Deschide meniul">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Acasă</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Despre noi</a></li>
+          <li class="nav-item"><a class="nav-link active current" aria-current="page" href="offer.html">Ofertă</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Galerie</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-4">
+    <h2 class="mb-3">Ofertă</h2>
+    <div class="table-responsive">
+      <table class="table table-bordered">
+        <caption>Gama noastră de produse</caption>
+        <thead class="table-dark">
+          <tr>
+            <th scope="col">Produs</th>
+            <th scope="col">Categorie</th>
+            <th scope="col">Detalii</th>
+            <th scope="col">Preț</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Iepuri de câmp</td>
+            <td rowspan="2">Autohton</td>
+            <td>Pentru vulturul tău vânător de elită.</td>
+            <td>60lei/kg</td>
+          </tr>
+          <tr>
+            <td>Găini Bio</td>
+            <td>It tastes like chicken.</td>
+            <td>30lei/kg</td>
+          </tr>
+          <tr>
+            <td>Pui de cangur</td>
+            <td>Exotic</td>
+            <td>Cine este un vultur bun?</td>
+            <td>100lei/kg</td>
+          </tr>
+          <tr>
+            <td>Viezure</td>
+            <td>Brânză, brad</td>
+            <td>Pentru vulturii imperiali romani. Ave Caesar!</td>
+            <td>200dinari/kg</td>
+          </tr>
+          <tr>
+            <td colspan="4"> PRODUSE INDISPONIBILE MOMENTAN: papagali, șoareci de câmp, marmote</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <section id="iepuri" class="py-3 fade-in">
+      <h3>Iepuri de câmp.</h3>
+      <p>O sursă consacrată de proteină pentru vulturul tău. Dacă nu îi dai iepure din când în când nu îl iubești.</p>
+      <a href="#top">Înapoi sus</a>
+    </section>
+
+    <section id="gaini" class="py-3 fade-in">
+      <h3>Găini Bio</h3>
+      <p>Pentru vulturii bătrâni se recomandă găini grase bio. Pisica nu este inclusă.</p>
+      <a href="#top">Înapoi sus</a>
+    </section>
+
+    <section id="cangur" class="py-3 fade-in">
+      <h3>Pui de cangur</h3>
+      <p>Vulturul tău nu a trăit până când nu a sfâșiat un pui de cangur. Știai că în Australia sunt mai mulți canguri
+        decât oameni? Nu pentru mult timp, dacă alegeți puii noștii de cangur suculenți.</p>
+      <a href="#top">Înapoi sus</a>
+    </section>
+    <section id="viezure" class="py-3 fade-in">
+      <h3>Viezure</h3>
+      <p>Pentru acvila ta agresivă.</p>
+      <a href="#top">Înapoi sus</a>
+    </section>
+
+    <section class="my-4">
+      <h3>Sfaturi nutriționale pentru vulturi.</h3>
+
+      <details>
+        <summary>Ce animăluț drăgălaș să cumpăr?</summary>
+        <p class="mt-2">
+          Consultă oferta și cere sfatul unui veterinar specializat în vulturi
+          pentru a optimiza nutriția păsării tale, dar poți lua de toate să vezi ce îi place. 
+        </p>
+      </details>
+    </section>
+
+    <section class="my-4">
+      <h3>Video cu vulturi.</h3>
+      <video class="eagle-video" controls preload="metadata">
+        <source src="https://alexbogdan.tech/videos/vultur.webm" type="video/webm">
+        Browserul tău nu e destul de puternic pentru acești vulturi!
+      </video>
+    </section>
+
+    <button type="button" class="btn cta" data-bs-toggle="modal" data-bs-target="#orderInfoModal">
+      Cum funcționează comanda?
+    </button>
+
+    <div class="modal fade" id="orderInfoModal" tabindex="-1" aria-labelledby="orderInfoModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h5" id="orderInfoModalLabel">Informații despre comandă</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Închide"></button>
+          </div>
+          <div class="modal-body">
+            <p>Alege prada râvnită din ofertă și trimite-ne o solicitare folosind formularul de vânat, pardon, contact.</p>
+            <p>Noi când primim comanda ta de la tine, localizăm animăluțul și îl extragem din mediul său, pentru a fi consumat de 
+              vulturul tău flămând. Îl vei primi pe preș în 24 de ore viu și legat. 
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Închide</button>
+            <a href="contact.html#prada" class="btn cta">Vezi formularul</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer py-3">
+    <div class="container">
+      <p class="mb-1">
+        <a class="link-light" href="index.html">vulturhaleală.food</a>
+        · <a class="link-light"
+          href="mailto:alexandru.tofanel@student.unitbv.ro">alexandru.tofanel@student.unitbv.ro</a>
+        · <a class="link-light" href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">Hartă
+          (se deschide într-o filă nouă)</a>
+        · <a class="link-light" href="#top">Înapoi sus</a>
+      </p>
+      <p class="small mb-0">Laboratorul 7 · site realizat de Tofănel Alexandru.</p>
+    </div>
+  </footer>
+
+  <script src="https://alexbogdan.tech/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

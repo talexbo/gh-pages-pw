@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clubul Pedala – Rezervare</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">   <!-- own CSS AFTER Bootstrap -->
+</head>
+<body>
+
+  <header class="site-header py-4" id="top">
+    <div class="container">
+      <h1 class="hero-title">Clubul Pedala</h1>
+      <p>Ciclism pentru toți: ture ușoare, prieteni și aer curat</p>
+    </div>
+  </header>
+
+  <nav class="navbar navbar-expand-md bg-body-tertiary" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/logo.png" alt="Sigla Clubului Pedala" height="32" class="d-inline-block align-text-top">
+        Clubul Pedala
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Deschide meniul">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Acasă</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Despre noi</a></li>
+          <li class="nav-item"><a class="nav-link" href="offer.html">Ofertă</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Galerie</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="calculator.html">Calculator</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="booking.html">Rezervare</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-4">
+    <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+      <h2 class="mb-0">Rezervă o tură pentru grup</h2>
+      <!-- TODO 5: în booking.js schimbi aspectul paginii cu classList.toggle când se apasă acest buton -->
+      <button type="button" class="btn btn-outline-secondary" id="theme-btn" aria-pressed="false">Mod întunecat</button>
+    </div>
+    <p class="mt-3">Prețul este de <strong>80 lei / persoană</strong>. Grupurile de 5 persoane primesc 10% reducere, iar cele de 10 persoane sau mai mult primesc 20%. Pagina folosește JavaScript din <code>booking.js</code>.</p>
+
+    <!-- TODO 2, 3, 4: formularul este gata, scrii codul în booking.js. novalidate = browserul nu mai arată propriile mesaje, le afișăm noi. -->
+    <form id="booking-form" novalidate>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label for="name" class="form-label">Nume și prenume</label>
+          <input type="text" class="form-control" id="name" autocomplete="name">
+          <p class="form-text text-danger mb-0" id="name-error" role="alert"></p>
+        </div>
+        <div class="col-md-6">
+          <label for="email" class="form-label">E-mail</label>
+          <input type="text" class="form-control" id="email" autocomplete="email">
+          <p class="form-text text-danger mb-0" id="email-error" role="alert"></p>
+        </div>
+        <div class="col-md-6">
+          <label for="people" class="form-label">Număr de persoane (1–30)</label>
+          <input type="number" class="form-control" id="people" value="1">
+          <p class="form-text text-danger mb-0" id="people-error" role="alert"></p>
+        </div>
+        <div class="col-md-6">
+          <p class="form-label mb-2">Preț estimat</p>
+          <!-- TODO 3: se actualizează din booking.js la fiecare modificare a numărului de persoane (evenimentul input) -->
+          <p class="output mb-0" id="preview"></p>
+        </div>
+        <div class="col-12">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="terms">
+            <label class="form-check-label" for="terms">Am citit regulile de siguranță</label>
+          </div>
+          <p class="form-text text-danger mb-0" id="terms-error" role="alert"></p>
+        </div>
+        <div class="col-12 d-flex gap-2">
+          <button type="submit" class="btn btn-success">Rezervă</button>
+          <button type="button" class="btn btn-outline-secondary" id="reset-btn">Șterge datele</button>
+        </div>
+      </div>
+    </form>
+
+    <p class="output mt-4" id="booking-result" role="status" hidden></p>
+
+  </main>
+
+  <footer class="site-footer py-3">
+    <div class="container">
+      <p>
+        Clubul Pedala · <a href="mailto:club@pedala.example">club@pedala.example</a>
+        · <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">Hartă (se deschide într-o filă nouă)</a>
+        · <a href="#top">Înapoi sus</a>
+      </p>
+      <p class="small">Model, Laboratorul 9 · club fictiv</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- own script for THIS page: loaded AFTER the page content, so the elements already exist (calculator.html keeps its own script.js) -->
+  <script src="booking.js"></script>
+
+</body>
+</html>
