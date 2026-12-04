@@ -6,10 +6,11 @@ body {
 
 .site-header {
   background-color: #7c0442;
-  color: #fff;
   background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("../../../../img/banner.jpg");
   background-position: center;
-  background-size: cover;
+  background-repeat: no-repeat;
+  background-size: 100% auto;
+  color: #fff;
 }
 
 .site-header h1 {
