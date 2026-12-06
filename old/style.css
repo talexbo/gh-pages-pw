@@ -1,6 +1,6 @@
 body {
     /*overflow cant be changed on body. since this type of styling is not for the body tag.*/
-    background-image: url(file:////home/mike/current/www/mine/bg.webp);
+    background-image: url(bg.webp);
     background-size: cover;
     max-width: 1050px;
     margin-left: auto;
