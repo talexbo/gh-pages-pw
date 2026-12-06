@@ -1,0 +1,108 @@
+body {
+    /*overflow cant be changed on body. since this type of styling is not for the body tag.*/
+    background-image: url(file:////home/mike/current/www/mine/bg.webp);
+    background-size: cover;
+    max-width: 1050px;
+    margin-left: auto;
+    margin-right: auto;
+    /*background: white;*/
+    color: black;
+    padding: 1em;
+}
+
+h1{
+	text-align: center; 
+	color:white; 
+	font-family: "Arial Black", Gadget, sans-serif;
+	font-weight: bold; 
+	text-shadow: 0.1em 0.1em 0em #a40e0e;"
+}
+
+h2 {
+	font-family: "Arial Black", Gadget, sans-serif;
+	color: white;
+	text-align: center;
+	text-shadow: 0.07em 0.07em 0em grey;
+}
+
+h3{
+	font-family: "Arial Black", Gadget, sans-serif;
+}
+
+p{
+font-family: Arial, Helvetica, sans-serif;
+}
+
+#langbar1 {
+	position: relative; 
+	width: 99%; 
+	margin-left: auto; 
+	margin-right: auto;"
+}
+
+#langbar2{
+	position: absolute; 
+	right: 0px
+}
+
+#langbar3{
+	font-family: Courier;
+	font-size: 0.75em;
+}
+
+.cnt {
+	color: #d7d7d7;
+	background-color: rgba(0, 0, 0, 0.75);
+	margin-top: 1.75em;
+	padding-left: 0.62em;
+	border:black 0.25em solid;
+}
+
+a:link {
+	font-family: Arial;
+	font-weight: bold;
+	color: #98f99e;
+   background-color: transparent;
+	text-decoration: none;
+}
+
+a:visited {
+	color: pink;
+	background-color: transparent;
+	text-decoration: none;
+}
+
+a:hover {
+	color: orange;
+	background-color: transparent;
+	text-decoration: underline;
+}
+
+a:active {
+	color: yellow;
+	background-color: transparent;
+	text-decoration: underline;
+}
+
+.cat {
+	display: inline-block;
+	margin: 0px 1em 0px 1em; 
+   background-color: var(--color256);
+   padding: 0px;
+   border-radius: 0.625em;
+}
+
+.links {
+	color: white;
+	font-family: Helvetica;
+	font-size: large;
+   text-align: center;
+   text-shadow: 0.07em 0.07em 0px #6656fc
+}
+
+hr{
+	 border: none;
+    height: 0.1em;
+    background-color: #ffffff;
+}
+ 
