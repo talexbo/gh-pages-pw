@@ -45,36 +45,53 @@
 
     <!-- [2] Variabile: rezultatul este scris de script.js în paragraful cu id="variables-result" -->
     <section class="my-4" id="variabile">
-      <h3>Despre club (variabile)</h3>
+      <h3>Despre magazin (variabile)</h3>
       <p id="variables-result" class="output"></p>
     </section>
 
     <!-- [3] Șiruri de caractere: metodele sunt aplicate în script.js, rezultatul apare în id="strings-result" -->
     <section class="my-4" id="siruri">
-      <h3>Numele turei (șiruri de caractere)</h3>
+      <h3>Numele produsului (șiruri de caractere)</h3>
       <p id="strings-result" class="output"></p>
     </section>
 
     <!-- [4] Funcția formatName() este apelată din buton prin onclick -->
     <section class="my-4" id="nume">
-      <h3>Formatează un nume</h3>
-      <label for="full-name" class="form-label">Prenume și nume (separate printr-un spațiu)</label>
-      <input type="text" class="form-control mb-2" id="full-name" value="Diana Vladescu">
-      <button type="button" class="btn btn-success mb-3" onclick="formatName()">Formatează numele</button>
+      <h3>Formatează un produs</h3>
+      <label for="full-name" class="form-label">Denumirea produsului (două cuvinte)</label>
+      <input type="text" class="form-control mb-2" id="full-name" value="Iepure viu">
+      <button type="button" class="btn btn-success mb-3" onclick="formatName()">Formatează produsul</button>
       <p id="name-result" class="output"></p>
     </section>
 
     <!-- [5] Funcția calculateTotal() citește cele trei câmpuri și scrie rezultatul în id="total-result" -->
     <section class="my-4" id="calcule">
-      <h3>Calculează prețul total</h3>
+      <h3>Calculează hrana pentru vulturi</h3>
       <div class="row g-3">
         <div class="col-md-4">
-          <label for="price" class="form-label">Preț pe persoană (lei, fără TVA)</label>
+          <label for="price" class="form-label">Preț/kg (<span id="unitate-pret">lei/kg</span>)</label>
           <input type="number" class="form-control" id="price" min="0" step="0.01" value="80">
         </div>
         <div class="col-md-4">
-          <label for="people" class="form-label">Număr de persoane</label>
-          <input type="number" class="form-control" id="people" min="1" step="1" value="3">
+          <label for="numar-vulturi" class="form-label">Numărul vulturilor</label>
+          <input type="number" class="form-control" id="numar-vulturi" min="1" step="1" value="3">
+        </div>
+        <div class="col-md-4">
+          <label for="tip-vultur" class="form-label">Tipul vulturului</label>
+          <select class="form-select" id="tip-vultur">
+            <option data-factor="1">baldeagle</option><option data-factor="1.15">vulturaur</option><option data-factor="1.3">vulturharpy</option>
+            <option data-factor="0.9">vulturpeste</option><option data-factor="1.05">japonez</option><option data-factor="1.25">filip</option><option data-factor="1.2">imperial</option>
+          </select>
+        </div>
+        <div class="col-md-4">
+          <label for="produs" class="form-label">Produs</label>
+          <select class="form-select" id="produs">
+            <option value="iepure">Iepure de câmp</option><option value="gaina">Găină Bio</option><option value="cangur">Pui de cangur</option><option value="viezure">Viezure</option>
+          </select>
+        </div>
+        <div class="col-md-4">
+          <label for="consum" class="form-label">Consum estimat (kg/vultur/zi)</label>
+          <input type="number" class="form-control" id="consum" min="0.01" step="0.01" value="0.30">
         </div>
         <div class="col-md-4">
           <label for="discount" class="form-label">Reducere (%)</label>
@@ -92,7 +109,7 @@
   <footer class="site-footer py-3">
     <div class="container">
       <p>
-        Clubul Pedala · <a href="mailto:club@pedala.example">club@pedala.example</a>
+        Vulturhaleală · <a href="mailto:alexandru.tofanel@student.unitbv.ro">contact</a>
         · <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">Hartă (se deschide într-o filă nouă)</a>
         · <a href="#top">Înapoi sus</a>
       </p>
