@@ -36,19 +36,26 @@ console.log(liniiSir.join("\n"));
 
 
 // ---------- [4] Function with strings: formatName() ----------
-function formatName(numeComplet) {
-  const denumire = numeComplet.trim().replace(/\s+/g, " ");
-  const spatiu = denumire.indexOf(" ");
+function formatName() {
+  const numeVultur = document.getElementById("nume-vultur").value.trim().replace(/\s+/g, " ");
+  const rezultat = document.getElementById("name-result");
+  const spatiu = numeVultur.indexOf(" ");
 
-  if (spatiu < 1 || spatiu === denumire.length - 1) {
+  if (spatiu < 1 || spatiu === numeVultur.length - 1) {
+    rezultat.textContent = "";
     return;
   }
 
-  const primul = denumire.slice(0, spatiu);
-  const rest = denumire.slice(spatiu + 1);
-  return "Produs: " + primul + "\n" +
-    "Sortiment: " + rest.toUpperCase() + "\n" +
-    "Inițiale: " + primul.charAt(0).toUpperCase() + "." + rest.charAt(0).toUpperCase() + ".";
+  const primul = numeVultur.slice(0, spatiu);
+  const rest = numeVultur.slice(spatiu + 1);
+  const cantitateSaptamanala = parseFloat(document.getElementById("cantitate").value) * 7;
+  if (isNaN(cantitateSaptamanala) || cantitateSaptamanala <= 0) {
+    rezultat.textContent = "";
+    return;
+  }
+
+  const initiale = primul.charAt(0).toUpperCase() + "." + rest.charAt(0).toUpperCase() + ".";
+  rezultat.textContent = primul + " " + rest.toUpperCase() + " are nevoie de " + cantitateSaptamanala.toFixed(2) + " kg de hrană pentru o săptămână (" + initiale + ")";
 }
 
 

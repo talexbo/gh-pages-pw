@@ -57,6 +57,10 @@
           </select>
         </div>
         <div class="col-md-6">
+          <label for="nume-vultur" class="form-label">Nume vultur</label>
+          <input type="text" class="form-control" id="nume-vultur" placeholder="Nume">
+        </div>
+        <div class="col-md-6">
           <label for="numar-vulturi" class="form-label">Număr vulturi</label>
           <input type="number" class="form-control" id="numar-vulturi" min="1" step="1" value="3">
         </div>
@@ -78,10 +82,11 @@
           <input type="text" class="form-control" id="cupon" placeholder="VULTUR30">
         </div>
         <div class="col-12">
-          <button type="button" class="btn btn-success" onclick="calculateTotal()">Calculează</button>
+          <button type="button" class="btn btn-success" onclick="calculateTotal(); formatName()">Calculează</button>
         </div>
       </div>
       <p id="total-result" class="output mt-3"></p>
+      <p id="name-result" class="output"></p>
     </section>
 
   </main>
