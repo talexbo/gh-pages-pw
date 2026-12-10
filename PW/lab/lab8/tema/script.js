@@ -3,126 +3,110 @@
 // Open DevTools (F12 -> Console) to see the console.log() messages.
 
 // ---------- [2] Variables ----------
-// const = a value that does not change; let = a value that can change.
-// (The examples from the lecture use "var". It works too, but let/const are the modern way.)
-const clubName = "Vulturhaleală";      // string (text)
-const foundedYear = 2026;               // number
+const numeMagazin = "Vulturhaleală";
+const anInfiintare = 2026;
 let stocPrada = 48;
 const esteOnline = true;
+const numarProduse = 4;
 
-console.log(clubName, typeof clubName);                    // Clubul Pedala string
-console.log(foundedYear, typeof foundedYear);              // 2019 number
+console.log(numeMagazin, typeof numeMagazin);
+console.log(anInfiintare, typeof anInfiintare);
 console.log(stocPrada, typeof stocPrada);
 console.log(esteOnline, typeof esteOnline);
+console.log(numarProduse, typeof numarProduse);
 
 stocPrada += 5;
-
-// document.getElementById("...") finds the element with this id on the page.
-// .textContent = "..." replaces the text inside that element.
 document.getElementById("variables-result").textContent =
-  clubName + " s-a deschis în " + foundedYear + ". Prăzi vii în stoc: " + stocPrada + ". Magazin online: " + esteOnline + ".";
+  numeMagazin + " s-a deschis în " + anInfiintare + ". Prăzi vii: " + stocPrada + ". Produse: " + numarProduse + ". Online: " + esteOnline + ".";
 
 
 // ---------- [3] Strings ----------
-const tourName = "Iepure viu";
+const numeProdus = "Iepure viu";
 
-console.log(tourName.length);           // 16
-console.log(tourName.toUpperCase());    // TURA LACUL VERDE
-
-const stringLines = [
-  "Textul: " + tourName,
-  "Lungimea (length): " + tourName.length,
-  "Majuscule (toUpperCase): " + tourName.toUpperCase(),
-  "Litere mici (toLowerCase): " + tourName.toLowerCase(),
-  "Primele 4 caractere (slice): " + tourName.slice(0, 4),
-  // substr(start, length) is the older method; it still works but slice() is recommended.
-  "Primele 4 caractere (substr): " + tourName.substr(0, 4),
-  "Poziția cuvântului viu (indexOf): " + tourName.indexOf("viu"),
-  "După înlocuire (replace): " + tourName.replace("viu", "proaspăt"),
-  // Template literal: backticks and ${...} put values inside text.
-  `Cu backtick: ${tourName} are ${tourName.length} caractere`
+const liniiSir = [
+  "Produs: " + numeProdus,
+  "Lungime: " + numeProdus.length,
+  "Majuscule: " + numeProdus.toUpperCase(),
+  "Litere mici: " + numeProdus.toLowerCase(),
+  "Primele 4 caractere (slice): " + numeProdus.slice(0, 4),
+  "Primele 4 caractere (substr): " + numeProdus.substr(0, 4),
+  "Poziția cuvântului viu: " + numeProdus.indexOf("viu"),
+  "După înlocuire: " + numeProdus.replace("viu", "proaspăt"),
+  `Oferta ${numeProdus} are ${numeProdus.length} caractere`
 ];
-// "\n" = new line (the .output class in style.css shows it as a line break)
-document.getElementById("strings-result").textContent = stringLines.join("\n");
+document.getElementById("strings-result").textContent = liniiSir.join("\n");
 
 
 // ---------- [4] Function with strings: formatName() ----------
-// Called from the button (onclick="formatName()" in calculator.html).
 function formatName() {
-  const fullName = document.getElementById("full-name").value.trim(); // trim() removes spaces at both ends
-  const output = document.getElementById("name-result");
+  const denumire = document.getElementById("full-name").value.trim().replace(/\s+/g, " ");
+  const rezultat = document.getElementById("name-result");
+  const spatiu = denumire.indexOf(" ");
 
-  const spaceIndex = fullName.indexOf(" ");   // position of the first space, or -1 if there is none
-  if (spaceIndex === -1) {
-    output.textContent = "Scrie denumirea produsului din două cuvinte.";
-    return;                                    // stop here: nothing more to do
+  if (spatiu < 1 || spatiu === denumire.length - 1) {
+    rezultat.textContent = "Denumire: două cuvinte";
+    return;
   }
 
-  const firstName = fullName.slice(0, spaceIndex);        // everything before the space
-  const lastName = fullName.slice(spaceIndex + 1);        // everything after the space
-
-  output.textContent =
-    "Produs: " + firstName + "\n" +
-    "Sortiment: " + lastName.toUpperCase() + "\n" +
-    "Inițiale: " + firstName.charAt(0).toUpperCase() + "." + lastName.charAt(0).toUpperCase() + ".";
+  const primul = denumire.slice(0, spatiu);
+  const rest = denumire.slice(spatiu + 1);
+  rezultat.textContent =
+    "Produs: " + primul + "\n" +
+    "Sortiment: " + rest.toUpperCase() + "\n" +
+    "Inițiale: " + primul.charAt(0).toUpperCase() + "." + rest.charAt(0).toUpperCase() + ".";
 }
 
 
 // ---------- [5] Functions with numbers: percentOf() and calculateTotal() ----------
-// Standard VAT rate in Romania since 1 August 2025 (check it again before using it in a real project).
 const VAT_RATE = 21;
 
-const produse = { iepure: [60, "lei", 0.30, 0.95], gaina: [30, "lei", 0.40, 0.85],
-  cangur: [100, "lei", 0.25, 0.90], viezure: [200, "dinari", 0.20, 0.75] };
+const produse = {
+  iepure: { pret: 60, moneda: "lei", consum: 0.30, satisfactie: 0.95 },
+  gaina: { pret: 30, moneda: "lei", consum: 0.40, satisfactie: 0.85 },
+  cangur: { pret: 100, moneda: "lei", consum: 0.25, satisfactie: 0.90 },
+  viezure: { pret: 200, moneda: "dinari", consum: 0.20, satisfactie: 0.75 }
+};
 
-function actualizeazaHrana(actualizeazaPret) {
+function actualizeazaHrana() {
   const produs = produse[document.getElementById("produs").value];
-  const vultur = document.getElementById("tip-vultur").selectedOptions[0];
-  document.getElementById("consum").value = (produs[2] * Number(vultur.dataset.factor)).toFixed(2);
-  if (actualizeazaPret) {
-    document.getElementById("price").value = produs[0];
-    document.getElementById("unitate-pret").textContent = produs[1] + "/kg";
-  }
+  const tipVultur = document.getElementById("tip-vultur").selectedOptions[0];
+  document.getElementById("cantitate").value = (produs.consum * Number(tipVultur.dataset.consum)).toFixed(2);
 }
 
-// A function with two parameters that returns a value.
 function percentOf(value, percent) {
   return value * percent / 100;
 }
 
-// Called from the button (onclick="calculateTotal()" in calculator.html).
 function calculateTotal() {
-  const numarVulturi = parseInt(document.getElementById("numar-vulturi").value, 10);
-  const consum = parseFloat(document.getElementById("consum").value);
-  const pret = parseFloat(document.getElementById("price").value);
-  const discountPercent = parseFloat(document.getElementById("discount").value);
+  const campNumar = document.getElementById("numar-vulturi").value;
+  const numarVulturi = parseInt(campNumar, 10);
+  const cantitate = parseFloat(document.getElementById("cantitate").value);
   const produs = produse[document.getElementById("produs").value];
-  const numeProdus = document.getElementById("produs").selectedOptions[0].textContent;
-  const output = document.getElementById("total-result");
+  const tipVultur = document.getElementById("tip-vultur").selectedOptions[0];
+  const procentReducere = document.getElementById("cupon").value.trim() === "VULTUR30" ? 30 : 0;
+  const rezultat = document.getElementById("total-result");
 
-  if (isNaN(numarVulturi) || numarVulturi < 1 || isNaN(consum) || consum <= 0 || isNaN(pret) || pret < 0) {
-    output.textContent = "Introdu un număr de vulturi, un consum și un preț valide.";
+  if (!Number.isInteger(Number(campNumar)) || isNaN(numarVulturi) || numarVulturi < 1 || isNaN(cantitate) || cantitate <= 0) {
+    rezultat.textContent = "Număr vulturi/cantitate: valori invalide";
     return;
   }
-  if (isNaN(discountPercent) || discountPercent < 0 || discountPercent > 100) {
-    output.textContent = "Reducerea trebuie să fie un număr între 0 și 100.";
-    return;
-  }
-  const cantitate = numarVulturi * consum;
-  const subtotal = cantitate * pret;
-  const discountValue = percentOf(subtotal, discountPercent);
-  const vat = percentOf(subtotal - discountValue, VAT_RATE);
-  const total = subtotal - discountValue + vat;
-  output.textContent = [
-    "Cantitate de " + numeProdus + ": " + cantitate.toFixed(2) + " kg/zi",
-    "Subtotal: " + subtotal.toFixed(2) + " " + produs[1],
-    "Reducere: " + (-discountValue).toFixed(2) + " " + produs[1],
-    "TVA: " + vat.toFixed(2) + " " + produs[1],
-    "Preț total: " + total.toFixed(2) + " " + produs[1],
-    "Nivel de satisfacție a păsării: " + Math.round(produs[3] * 100) + "%"
+
+  const totalKg = numarVulturi * cantitate;
+  const subtotal = totalKg * produs.pret;
+  const reducere = percentOf(subtotal, procentReducere);
+  const dupaReducere = subtotal - reducere;
+  const tva = percentOf(dupaReducere, VAT_RATE);
+  const total = dupaReducere + tva;
+  const satisfactie = Math.min(100, Math.round(produs.satisfactie * Number(tipVultur.dataset.satisfactie) * 100));
+  rezultat.textContent = [
+    "Vulturi: " + numarVulturi + " × " + tipVultur.textContent,
+    "Cantitate de " + document.getElementById("produs").selectedOptions[0].textContent + ": " + totalKg.toFixed(2) + " kg/zi",
+    "Reducere: " + procentReducere + "%",
+    "Total cu TVA: " + total.toFixed(2) + " " + produs.moneda,
+    "Nivel de satisfacție a păsării: " + satisfactie + "%"
   ].join("\n");
 }
 
-actualizeazaHrana(true);
-document.getElementById("produs").addEventListener("change", function () { actualizeazaHrana(true); });
-document.getElementById("tip-vultur").addEventListener("change", function () { actualizeazaHrana(false); });
+actualizeazaHrana();
+document.getElementById("produs").addEventListener("change", actualizeazaHrana);
+document.getElementById("tip-vultur").addEventListener("change", actualizeazaHrana);
