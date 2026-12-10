@@ -16,42 +16,37 @@ console.log(esteOnline, typeof esteOnline);
 console.log(numarProduse, typeof numarProduse);
 
 stocPrada += 5;
-document.getElementById("variables-result").textContent =
-  numeMagazin + " s-a deschis în " + anInfiintare + ". Prăzi vii: " + stocPrada + ". Produse: " + numarProduse + ". Online: " + esteOnline + ".";
 
 
 // ---------- [3] Strings ----------
-const numeProdus = "Iepure viu";
+const numeProdus = "Hrană vultur";
 
 const liniiSir = [
-  "Produs: " + numeProdus,
-  "Lungime: " + numeProdus.length,
-  "Majuscule: " + numeProdus.toUpperCase(),
-  "Litere mici: " + numeProdus.toLowerCase(),
-  "Primele 4 caractere (slice): " + numeProdus.slice(0, 4),
-  "Primele 4 caractere (substr): " + numeProdus.substr(0, 4),
-  "Poziția cuvântului viu: " + numeProdus.indexOf("viu"),
-  "După înlocuire: " + numeProdus.replace("viu", "proaspăt"),
-  `Oferta ${numeProdus} are ${numeProdus.length} caractere`
+  numeProdus,
+  numeProdus.length,
+  numeProdus.toUpperCase(),
+  numeProdus.toLowerCase(),
+  numeProdus.slice(0, 4),
+  numeProdus.substr(0, 4),
+  numeProdus.indexOf("vultur"),
+  numeProdus.replace("vultur", "pradă"),
+  `${numeProdus} (${numeProdus.length})`
 ];
-document.getElementById("strings-result").textContent = liniiSir.join("\n");
+console.log(liniiSir.join("\n"));
 
 
 // ---------- [4] Function with strings: formatName() ----------
-function formatName() {
-  const denumire = document.getElementById("full-name").value.trim().replace(/\s+/g, " ");
-  const rezultat = document.getElementById("name-result");
+function formatName(numeComplet) {
+  const denumire = numeComplet.trim().replace(/\s+/g, " ");
   const spatiu = denumire.indexOf(" ");
 
   if (spatiu < 1 || spatiu === denumire.length - 1) {
-    rezultat.textContent = "Denumire: două cuvinte";
     return;
   }
 
   const primul = denumire.slice(0, spatiu);
   const rest = denumire.slice(spatiu + 1);
-  rezultat.textContent =
-    "Produs: " + primul + "\n" +
+  return "Produs: " + primul + "\n" +
     "Sortiment: " + rest.toUpperCase() + "\n" +
     "Inițiale: " + primul.charAt(0).toUpperCase() + "." + rest.charAt(0).toUpperCase() + ".";
 }
@@ -78,16 +73,14 @@ function percentOf(value, percent) {
 }
 
 function calculateTotal() {
-  const campNumar = document.getElementById("numar-vulturi").value;
-  const numarVulturi = parseInt(campNumar, 10);
+  const numarVulturi = parseInt(document.getElementById("numar-vulturi").value, 10);
   const cantitate = parseFloat(document.getElementById("cantitate").value);
   const produs = produse[document.getElementById("produs").value];
-  const tipVultur = document.getElementById("tip-vultur").selectedOptions[0];
   const procentReducere = document.getElementById("cupon").value.trim() === "VULTUR30" ? 30 : 0;
   const rezultat = document.getElementById("total-result");
+  rezultat.textContent = procentReducere + "%";
 
-  if (!Number.isInteger(Number(campNumar)) || isNaN(numarVulturi) || numarVulturi < 1 || isNaN(cantitate) || cantitate <= 0) {
-    rezultat.textContent = "Număr vulturi/cantitate: valori invalide";
+  if (isNaN(numarVulturi) || numarVulturi < 1 || isNaN(cantitate) || cantitate <= 0) {
     return;
   }
 
@@ -97,14 +90,7 @@ function calculateTotal() {
   const dupaReducere = subtotal - reducere;
   const tva = percentOf(dupaReducere, VAT_RATE);
   const total = dupaReducere + tva;
-  const satisfactie = Math.min(100, Math.round(produs.satisfactie * Number(tipVultur.dataset.satisfactie) * 100));
-  rezultat.textContent = [
-    "Vulturi: " + numarVulturi + " × " + tipVultur.textContent,
-    "Cantitate de " + document.getElementById("produs").selectedOptions[0].textContent + ": " + totalKg.toFixed(2) + " kg/zi",
-    "Reducere: " + procentReducere + "%",
-    "Total cu TVA: " + total.toFixed(2) + " " + produs.moneda,
-    "Nivel de satisfacție a păsării: " + satisfactie + "%"
-  ].join("\n");
+  console.log(total.toFixed(2));
 }
 
 actualizeazaHrana();

@@ -40,36 +40,12 @@
   </nav>
 
   <main class="container my-4">
-    <h2>Calculator de hrană pentru vulturi</h2>
-    <p>Alege numărul și tipul vulturilor, produsul și cantitatea estimată per vultur pe zi.</p>
+    <h2>Hrană vulturilor</h2>
 
-    <!-- [2] Variabile: rezultatul este scris de script.js în paragraful cu id="variables-result" -->
-    <section class="my-4" id="variabile">
-      <h3>Despre magazin (variabile)</h3>
-      <p id="variables-result" class="output"></p>
-    </section>
-
-    <!-- [3] Șiruri de caractere: metodele sunt aplicate în script.js, rezultatul apare în id="strings-result" -->
-    <section class="my-4" id="siruri">
-      <h3>Numele produsului (șiruri de caractere)</h3>
-      <p id="strings-result" class="output"></p>
-    </section>
-
-    <!-- [4] Funcția formatName() este apelată din buton prin onclick -->
-    <section class="my-4" id="nume">
-      <h3>Formatează un produs</h3>
-      <label for="full-name" class="form-label">Denumirea produsului (pentru formatare)</label>
-      <input type="text" class="form-control mb-2" id="full-name" value="Iepure viu">
-      <button type="button" class="btn btn-success mb-3" onclick="formatName()">Formatează produsul</button>
-      <p id="name-result" class="output"></p>
-    </section>
-
-    <!-- [5] Funcția calculateTotal() calculează cantitatea și prețul total. -->
     <section class="my-4" id="calcule">
-      <h3>Calculează hrana pentru vulturi</h3>
       <div class="row g-3">
         <div class="col-md-6">
-          <label for="tip-vultur" class="form-label">Tipul vulturului</label>
+          <label for="tip-vultur" class="form-label">Tip</label>
           <select class="form-select" id="tip-vultur">
             <option value="baldeagle" data-consum="1" data-satisfactie="1">Vultur american</option>
             <option value="vulturaur" data-consum="1.15" data-satisfactie="1">Vultur auriu</option>
@@ -81,7 +57,7 @@
           </select>
         </div>
         <div class="col-md-6">
-          <label for="numar-vulturi" class="form-label">Numărul vulturilor</label>
+          <label for="numar-vulturi" class="form-label">Număr vulturi</label>
           <input type="number" class="form-control" id="numar-vulturi" min="1" step="1" value="3">
         </div>
         <div class="col-md-6">
@@ -94,15 +70,15 @@
           </select>
         </div>
         <div class="col-md-6">
-          <label for="cantitate" class="form-label">Cantitate estimată per vultur (kg/zi)</label>
+          <label for="cantitate" class="form-label">kg/zi/vultur</label>
           <input type="number" class="form-control" id="cantitate" min="0.01" step="0.01" value="0.30">
         </div>
         <div class="col-md-6">
-          <label for="cupon" class="form-label">Cupon</label>
+          <label for="cupon" class="form-label">Cupon VULTUR30</label>
           <input type="text" class="form-control" id="cupon" placeholder="VULTUR30">
         </div>
         <div class="col-12">
-          <button type="button" class="btn btn-success" onclick="calculateTotal()">Calculează totalul</button>
+          <button type="button" class="btn btn-success" onclick="calculateTotal()">Calculează</button>
         </div>
       </div>
       <p id="total-result" class="output mt-3"></p>
@@ -114,10 +90,10 @@
     <div class="container">
       <p>
         Vulturhaleală · <a href="mailto:alexandru.tofanel@student.unitbv.ro">contact</a>
-        · <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">Hartă (se deschide într-o filă nouă)</a>
+        · <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">Hartă</a>
         · <a href="#top">Înapoi sus</a>
       </p>
-      <p class="small">Laboratorul 8 · calculator demonstrativ pentru hrana vulturilor</p>
+      <p class="small">Laboratorul 8</p>
     </div>
   </footer>
 
