@@ -46,6 +46,10 @@ body {
   color: #fff;
 
 }
+.nav-item {
+  min-width: none;
+}
+.nav-
 
 .btn.cta {
   --bs-btn-color: #fff;
