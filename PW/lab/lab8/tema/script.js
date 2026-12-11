@@ -9,53 +9,59 @@ let stocPrada = 48;
 const esteOnline = true;
 const numarProduse = 4;
 
+stocPrada += 5;
+
 console.log(numeMagazin, typeof numeMagazin);
 console.log(anInfiintare, typeof anInfiintare);
 console.log(stocPrada, typeof stocPrada);
 console.log(esteOnline, typeof esteOnline);
 console.log(numarProduse, typeof numarProduse);
 
-stocPrada += 5;
+document.getElementById("variables-result").textContent =
+  `${numeMagazin} s-a deschis în ${anInfiintare}. Prăzi vii: ${stocPrada}. Produse: ${numarProduse}. Online: ${esteOnline}.`;
 
 
 // ---------- [3] Strings ----------
 const numeProdus = "Hrană vultur";
 
 const liniiSir = [
-  numeProdus,
-  numeProdus.length,
-  numeProdus.toUpperCase(),
-  numeProdus.toLowerCase(),
-  numeProdus.slice(0, 4),
-  numeProdus.substr(0, 4),
-  numeProdus.indexOf("vultur"),
-  numeProdus.replace("vultur", "pradă"),
-  `${numeProdus} (${numeProdus.length})`
+  //numeProdus,
+  //numeProdus.length,
+  //numeProdus.toUpperCase(),
+  //numeProdus.toLowerCase(),
+  //numeProdus.slice(0, 4),
+  //numeProdus.substr(0, 4),
+  //numeProdus.indexOf("vultur"),
+  //numeProdus.replace("vultur", "pradă"),
+ `Denumirea "${numeProdus}" are ${numeProdus.length} caractere`
 ];
+document.getElementById("strings-result").textContent = liniiSir.join("\n");
 console.log(liniiSir.join("\n"));
 
 
 // ---------- [4] Function with strings: formatName() ----------
 function formatName() {
-  const numeVultur = document.getElementById("nume-vultur").value.trim().replace(/\s+/g, " ");
+  const numeVultur = document.getElementById("full-name").value.trim().replace(/\s+/g, " ");
   const rezultat = document.getElementById("name-result");
   const spatiu = numeVultur.indexOf(" ");
 
   if (spatiu < 1 || spatiu === numeVultur.length - 1) {
-    rezultat.textContent = "";
+    rezultat.textContent = "Introdu prenumele și numele vulturului, separate printr-un spațiu.";
     return;
   }
 
   const primul = numeVultur.slice(0, spatiu);
   const rest = numeVultur.slice(spatiu + 1);
   const cantitateSaptamanala = parseFloat(document.getElementById("cantitate").value) * 7;
+  const initiale = primul.charAt(0).toUpperCase() + "." + rest.charAt(0).toUpperCase() + ".";
+  const numeFormatat = primul + " " + rest.toUpperCase() + " (" + initiale + ")";
+
   if (isNaN(cantitateSaptamanala) || cantitateSaptamanala <= 0) {
-    rezultat.textContent = "";
+    rezultat.textContent = numeFormatat;
     return;
   }
 
-  const initiale = primul.charAt(0).toUpperCase() + "." + rest.charAt(0).toUpperCase() + ".";
-  rezultat.textContent = primul + " " + rest.toUpperCase() + " are nevoie de " + cantitateSaptamanala.toFixed(2) + " kg de hrană pentru o săptămână (" + initiale + ")";
+  rezultat.textContent = numeFormatat + " are nevoie de " + cantitateSaptamanala.toFixed(2) + " kg de hrană pentru o săptămână";
 }
 
 

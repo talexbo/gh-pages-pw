@@ -28,7 +28,7 @@ Imaginea din gif e public domain (sursa: duckduckgo cu filtru de public domain).
 ## Observații (opțional)
 Ce a fost greu? Ce nu ai reușit să faci?
 
-La TODO4 am pus un câmp Nume Vultur doar pentru că nu știam cum aș putea să introduc un câmp cu user inputed string în calculator pt site-ul ăsta.
+La TODO4 am pus un câmp Nume Vultur doar pentru că nu știam cum aș putea să introduc un câmp cu user inputed string în calculator pt site-ul ăsta. NU am tva. Am în schimb cupoane de reducere care aplică o reducere dacă codul e corect. 
 
 Și cum să fac meniuri dropdown cu 
 
@@ -44,3 +44,4 @@ La TODO4 am pus un câmp Nume Vultur doar pentru că nu știam cum aș putea să
 
 
 Am întrebat AI-ul la final dacă logica e corectă și mi-a dat că nu am condiție pentru cazul în care numarul vulturilor e mai mic ca 1. ups. Dar am modificat.
+
