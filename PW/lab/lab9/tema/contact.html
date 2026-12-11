@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vulturhalealeă – Contact</title>
+  <link href="https://alexbogdan.tech/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<video class="page-background" autoplay muted loop playsinline aria-hidden="true">
+  <source src="https://alexbogdan.tech/videos/background.mp4" type="video/mp4"></video>
+  <header class="site-header text-white py-4" id="top">
+    <div class="container">
+      <h1 class="hero-title h2 mb-1">Vulturhaleală</h1>
+      <p class="mb-0">Mâncare vie și drăgălașă pentru vulturul tău flămând.</p>
+    </div>
+  </header>
+
+  <nav class="site-nav navbar navbar-expand-md bg-body-tertiary" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><img src="images/vulturhaleala.png" alt="Vulturhaleală" height="50"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
+        aria-controls="mainMenu" aria-expanded="false" aria-label="Deschide meniul">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Acasă</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Despre noi</a></li>
+          <li class="nav-item"><a class="nav-link" href="offer.html">Ofertă</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Galerie</a></li>
+          <li class="nav-item"><a class="nav-link" href="calculator.html">Calculator</a></li>
+          <li class="nav-item"><a class="nav-link active current" aria-current="page" href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-4">
+
+    <section class="my-4" id="prada">
+      <h3>Comanda dumneavoastră e poruncă pentru mine</h3>
+      <form action="contact.html" method="get">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label for="fullname" class="form-label">Nume și prenume</label>
+            <input type="text" class="form-control" id="fullname" name="fullname" required minlength="3"
+              autocomplete="name">
+          </div>
+          <div class="col-md-6">
+            <label for="email" class="form-label">Adresă de e-mail</label>
+            <input type="email" class="form-control" id="email" name="email" required autocomplete="email">
+          </div>
+          <div class="col-md-7">
+            <label for="address" class="form-label">Adresă</label>
+            <input type="address" class="form-control" id="address1" name="address" required autocomplete="address-level1">
+            <br><input type="address" class="form-control" id="address2" name="address" required autocomplete="address-level2">
+          </div>
+          <div class="col-md-6">
+            <label for="product" class="form-label">Animăluț delicios</label>
+            <select class="form-select" id="product" name="product" required>
+              <option value="" selected disabled>Alege prada</option>
+              <option value="iepuri">Iepuri de câmp</option>
+              <option value="gaini">Găini bio</option>
+              <option value="cangur">Pui de cangur</option>
+              <option value="viezure">Viezure</option>
+            </select>
+          </div>
+          <div class="col-md-6">
+            <label for="product" class="form-label">Cât de nesătulă este pasărea?</label>
+            <select class="form-select" id="product" name="product" required>
+              <option value="" selected disabled> </option>
+              <option value="1buc">1 exemplar</option>
+              <option value="5kg">5kg</option>
+              <option value="10kg">10kg</option>
+              <option value="50kg">50kg</option>
+              <option value="mult">mai mult (să-mi ziceți în mesaj)</option>
+            </select>
+          </div>
+          <div class="col-12">
+            <label for="message" class="form-label">Scrieți-mi meaje</label>
+            <textarea class="form-control" id="message" name="message" rows="4"
+              placeholder="VĂ ROG! ADICĂ, VĂ SOMEZ! NU ÎMI MAI TRIMITEȚI ÎNJURĂTURI, VEGANILOR!" required
+              minlength="10"></textarea>
+          </div>
+          <div class="col-12">
+            <button type="submit" class="btn btn-lg cta">Gratificați-vă pasărea!</button>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <h2 class="mb-3">Contact</h2>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card h-100 lift">
+          <div class="card-body">
+            <h3 class="h5 card-title">Contact</h3>
+            <p class="card-text"><a href="mailto:alexandru.tofanel@student.unitbv.ro">Email</a></p>
+            <p class="card-text"><a href="tel:070000000">Nr. Tel.</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="card h-100 lift">
+          <div class="card-body">
+            <h3 class="h5 card-title">Adresă</h3>
+            <address>
+              Strada Vulturelului<br>
+              Vulturești, 999999<br>
+              Jud. Sălaj
+            </address>
+            <p>
+              <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">
+                Cuibul Vulturului.
+              </a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+  </main>
+
+  <footer class="site-footer py-3">
+    <div class="container">
+      <p class="mb-1">
+        <a class="link-light" href="index.html">vulturhaleală.food</a>
+        · <a class="link-light"
+          href="mailto:alexandru.tofanel@student.unitbv.ro">alexandru.tofanel@student.unitbv.ro</a>
+        · <a class="link-light" href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">Hartă
+          (se deschide într-o filă nouă)</a>
+        · <a class="link-light" href="#top">Înapoi sus</a>
+      </p>
+      <p class="small mb-0">Laboratorul 8 · site realizat de Tofănel Alexandru.</p>
+    </div>
+  </footer>
+
+  <script src="https://alexbogdan.tech/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
