@@ -27,14 +27,15 @@ const errorBoxes = [
 // ---------- [2] Conditions: if / else if / else ----------
 // Returns the discount (in percent) for a group. The first condition that is true wins.
 function getDiscount(people) {
-  if (people >= 10) {
+  if (people >= 200) {
     return 20;
-  } else if (people >= 5) {
+  } else if (people >= 2) {
     return 10;
   } else {
     return 0;
   }
 }
+console.log(getDiscount(3), getDiscount(7), getDiscount(12));
 
 // Total price for the group, using the discount from getDiscount().
 function getTotal(people) {
@@ -47,14 +48,19 @@ console.log(getDiscount(3), getDiscount(7), getDiscount(12));   // 0 10 20
 
 // ---------- [3] Events: addEventListener ----------
 // updatePreview() runs every time the user changes the number of people.
-function updatePreview() {
-  const people = parseInt(peopleInput.value, 10);
-  if (isNaN(people) || people < 1) {
-    preview.textContent = "Scrie numărul de persoane ca să vezi prețul.";
-    return;
-  }
-  preview.textContent =
-    "Reducere: " + getDiscount(people) + "% · Total estimat: " + getTotal(people).toFixed(2) + " lei";
+//function updatePreview() {
+//  const people = parseInt(peopleInput.value, 10);
+//  if (isNaN(people) || people < 1) {
+//    preview.textContent = "Scrie numărul de persoane ca să vezi prețul.";
+//    return;
+//  }
+//  preview.textContent =
+//    "Reducere: " + getDiscount(people) + "% · Total estimat: " + getTotal(people).toFixed(2) + " lei";
+//}
+
+funtion updatePreview() {
+  const vulturari = parseInt(peopleInput.value, 10);
+  if (isNaN(vulturari))
 }
 
 // addEventListener(event, function): when the event happens, the browser calls the function.
